@@ -1,4 +1,10 @@
 
+
+#### [Table of Contents](https://tortoisesvn.net/docs/release/TortoiseSVN_en/)
+
+![](https://tortoisesvn.net/docs/release/TortoiseSVN_en/images/tortoisesvn_logo_hor468x64.png)
+
+
 > [Saved Data Settings](https://tortoisesvn.net/docs/release/TortoiseSVN_en/tsvn-dug-settings.html#tsvn-dug-settings-saved-data)
 
 Authentication data
